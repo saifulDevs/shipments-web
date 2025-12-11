@@ -12,7 +12,7 @@ export default function EntryDetailsPanel({ shipment }: EntryDetailsPanelProps) 
   if (!shipment) return null
 
   return (
-    <div className="bg-gray-50/50 rounded-2xl border border-gray-100 p-8 w-full max-w-sm relative">
+    <div className="bg-gray-50/50 rounded-2xl border border-gray-100 p-4  w-full max-w-sm relative">
       <div className="mb-8">
         <div className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Entry For</div>
         <h2 className="text-xl font-bold text-gray-900 tracking-tight">{shipment.owner}-{shipment.id}</h2>
@@ -25,8 +25,8 @@ export default function EntryDetailsPanel({ shipment }: EntryDetailsPanelProps) 
           { label: 'GDT Fee', value: '25.00' },
           { label: 'Port Fees', value: '80.00' },
         ].map((item) => (
-          <div key={item.label} className="flex items-center justify-between group">
-            <label className="text-[10px] font-bold text-gray-500 uppercase tracking-widest group-hover:text-gray-700 transition-colors">{item.label}</label>
+          <div key={item.label} className="flex items-center justify-between group ">
+            <label className="text-[10px] pr-2 font-bold text-gray-500 uppercase tracking-widest group-hover:text-gray-700 transition-colors">{item.label}</label>
             <div className="relative w-36">
               <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-sm font-medium">$</span>
               <input

@@ -26,7 +26,7 @@ export default function ShipmentTable({ data, selectedId, onSelect, checkedIds, 
   const allChecked = data.length > 0 && checkedIds.size === data.length
   const isIndeterminate = checkedIds.size > 0 && checkedIds.size < data.length
   return (
-    <div className="bg-white rounded-2xl  border border-gray-100/50 p-8 space-y-6 ">
+    <div className="bg-white rounded-2xl  border border-gray-100/50 p-4 space-y-6 ">
       {/* Toolbar */}
       <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
         <div className="flex items-center gap-4 w-full sm:w-auto">

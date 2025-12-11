@@ -49,7 +49,7 @@ const getIcon = (type: string) => {
 export default function NotificationDropdown() {
   return (
     <Menu as="div" className="relative">
-      <MenuButton className="relative inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-900 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+      <MenuButton className="relative inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1.5 text-xs font-semibold text-gray-900 hover:bg-gray-200 ">
         <span className="flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white">12</span>
         <span>Notifications</span>
       </MenuButton>
