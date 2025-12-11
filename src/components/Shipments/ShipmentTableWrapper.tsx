@@ -6,7 +6,7 @@ interface ShipmentTableWrapperProps {
 
 export default function ShipmentTableWrapper({ children }: ShipmentTableWrapperProps) {
   return (
-    <div className="bg-white shadow-sm ring-1 ring-gray-900/5 sm:rounded-xl overflow-hidden">
+    <div className="bg-white shadow-[0_2px_10px_rgb(0,0,0,0.02)] border border-gray-100 sm:rounded-2xl overflow-hidden">
       {children}
     </div>
   )

@@ -2,7 +2,7 @@ import ProgressItem from './ProgressItem'
 
 export default function UploadStatusList() {
   return (
-    <div className="absolute bottom-8 left-8 space-y-3 animate-slide-up">
+    <div className=" space-y-3 animate-slide-up">
       <div className="flex items-center gap-3 bg-blue-50 px-4 py-2 rounded-full w-fit">
         <ProgressItem label="Uploading files" status="completed" />
       </div>

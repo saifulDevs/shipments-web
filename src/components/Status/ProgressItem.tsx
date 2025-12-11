@@ -1,4 +1,4 @@
-import { Fragment } from 'react'
+import {  } from 'react'
 
 interface ProgressItemProps {
   label: string

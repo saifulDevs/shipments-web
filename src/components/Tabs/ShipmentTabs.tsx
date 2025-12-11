@@ -12,7 +12,7 @@ export default function ShipmentTabs() {
   ]
 
   return (
-    <div className="w-full max-w-[250px]">
+ 
       <TabGroup>
         <TabList className="flex gap-3">
           {tabs.map((tab) => (
@@ -20,11 +20,11 @@ export default function ShipmentTabs() {
               key={tab.name}
               className={({ selected }) =>
                 classNames(
-                  'rounded-full cursor-pointer px-6 py-2 text-xs font-bold leading-5 flex items-center justify-center gap-2 transition-all border',
-                  'focus:outline-none ',
+                  'rounded-full cursor-pointer px-6 py-2.5 text-xs font-bold leading-5 flex items-center justify-center gap-2 transition-all',
+                  'focus:outline-none focus:ring-2 focus:ring-blue-500/20',
                   selected
-                    ? 'bg-blue-50 text-blue-600 border-blue-100 '
-                    : 'bg-white text-gray-500 border-gray-200 hover:bg-gray-50 hover:text-gray-700'
+                    ? 'text-blue-600 bg-blue-50 '
+                    : ' text-gray-500 border-gray-200 hover:bg-gray-50 hover:text-gray-700'
                 )
               }
             >
@@ -34,6 +34,6 @@ export default function ShipmentTabs() {
           ))}
         </TabList>
       </TabGroup>
-    </div>
+  
   )
 }
